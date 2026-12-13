@@ -387,3 +387,13 @@ JOIN medication
 WHERE medication.brand_name ILIKE '%Panadol%'
 AND pharmacy_stock.quantity_available > 0
 ORDER BY pharmacy_stock.quantity_available DESC;
+
+--UPDATE patient
+--SET phone = '01188888888', address = 'Maadi, Cairo'
+--WHERE patient_id = 3;
+
+--DELETE FROM prescription WHERE doctor_id = 1;
+--DELETE FROM doctor WHERE doctor_id = 1;
+
+--INSERT INTO doctor (doctor_id, doctor_name, specialty, phone)
+--VALUES (21, 'Ahmed Samy', 'Pediatrics', '01010000021');
